@@ -1,0 +1,26 @@
+# Raw data, secrets, local venv & personal working notes
+data/raw/*.csv
+data/raw/*.asc
+data/raw/*.zip
+.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+.pytest_cache/
+_T3_Private_Study_Notes/
+
+# dbt build artifacts & packages
+dbt_novabank/target/
+dbt_novabank/dbt_packages/
+dbt_novabank/logs/
+
+# AI / IDE local folders
+.gemini/
+.claude/
+.cursor/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
