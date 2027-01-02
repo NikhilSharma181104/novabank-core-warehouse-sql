@@ -1,0 +1,6 @@
+trans_id,account_id,amount,balance,trans_date,trap_note
+695247,2378,700.0,700.0,1993-01-01,duplicate_real_trans_id
+171812,576,900.0,900.0,1993-01-01,duplicate_real_trans_id
+207264,704,1000.0,1000.0,1993-01-01,duplicate_real_trans_id
+99999901,999999,500.0,500.0,1999-01-01,orphan_account_fk
+99999902,1,-250.0,100.0,1999-01-01,negative_amount_check
